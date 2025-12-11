@@ -1,0 +1,2 @@
+# shapium-registry
+Generated scaffold.
